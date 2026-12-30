@@ -19,7 +19,7 @@ En responsiv administrationsdashboard för SmartParking, byggd som en statisk fr
 - JavaScript
 - [Bootstrap 5.3](https://getbootstrap.com/)
 
-Bootstrap laddas via CDN, så en internetuppkoppling krävs för att ladda biblioteket. Projektet innehåller inga backend-tjänster eller databasfunktioner.
+Bootstrap finns lokalt i `assets/`, så projektet kräver ingen internetuppkoppling för att ladda biblioteket. Projektet innehåller inga backend-tjänster eller databasfunktioner.
 
 ## Så kör du projektet
 
